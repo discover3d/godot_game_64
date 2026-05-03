@@ -1,0 +1,22 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://ndyr6phqt5yx"
+path="res://.godot/imported/Monks_Hood_Down.obj-224e9c914ab88a7ba13c3d00eb7e972f.mesh"
+
+[deps]
+
+files=["res://.godot/imported/Monks_Hood_Down.obj-224e9c914ab88a7ba13c3d00eb7e972f.mesh"]
+
+source_file="res://godot_character_creator/meshes_for_generation/Monks_Hood_Down.obj"
+dest_files=["res://.godot/imported/Monks_Hood_Down.obj-224e9c914ab88a7ba13c3d00eb7e972f.mesh", "res://.godot/imported/Monks_Hood_Down.obj-224e9c914ab88a7ba13c3d00eb7e972f.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true
+force_disable_mesh_compression=false

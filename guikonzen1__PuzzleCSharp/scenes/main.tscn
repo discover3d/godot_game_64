@@ -1,0 +1,20 @@
+[gd_scene load_steps=3 format=3 uid="uid://co8ko2ae4ur0u"]
+
+[ext_resource type="Script" uid="uid://bg7yv50y0loqh" path="res://scenes/Main.cs" id="1_o5qli"]
+
+[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_o5qli"]
+size = Vector2(64, 64)
+
+[node name="Main" type="Node2D"]
+script = ExtResource("1_o5qli")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = SubResource("PlaceholderTexture2D_o5qli")
+centered = false
+
+[node name="PlaceBuildingButton" type="Button" parent="."]
+offset_left = 4.0
+offset_top = 602.0
+offset_right = 121.0
+offset_bottom = 633.0
+text = "Place Building"

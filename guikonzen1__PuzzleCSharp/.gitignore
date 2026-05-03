@@ -1,0 +1,37 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+# Godot-specific files
+.import/
+*.godot/tmp/
+*.godot/imported/
+
+# Mono/.NET-specific files
+.mono/
+*.mono/
+*.csproj
+*.sln
+*.suo
+*.user
+*.unityproj
+*.dotSettings
+.vscode/
+
+# Build artifacts
+bin/
+obj/
+*.dll
+*.exe
+*.pdb
+*.mdb
+*.log
+
+# Godot export templates
+export_presets.cfg
+
+# Godot editor cache
+.editorconfig
+
+# VSCode-specific files
+.vscode/
+*.code-workspace

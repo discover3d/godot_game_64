@@ -1,0 +1,34 @@
+Texture : Author : License
+
+
+skin/female/native_american_female_young : CutOff3D : CC0
+
+skin/female/hispanic_female_middleage : Eve Hill Sisters Production Company : CC-BY 1.0
+
+skin/female/asian_female_young : wolgade/MakeHuman Team : CC0
+skin/female/asian_female_middleage : wolgade/MakeHuman Team : CC0
+skin/female/asian_female_old : wolgade/MakeHuman Team : CC0
+
+skin/female/caucasian_female_young : o4saken : CC-BY 1.0
+skin/female/caucasian_female_middleage : spamrakuen : CC0
+skin/female/caucasian_female_old : OnlyTheGhosts : CC0
+
+skin/female/african_female_young : wolgade/MakeHuman Team : CC0
+skin/female/african_female_middleage : wolgade/MakeHuman Team : CC0
+skin/female/african_female_old : wolgade/MakeHuman Team : CC0
+
+skin/male/asian_male_young : wolgade/MakeHuman Team : CC0
+skin/male/asian_male_middleage : wolgade/MakeHuman Team : CC0
+skin/male/asian_male_old : wolgade/MakeHuman Team : CC0
+
+skin/male/caucasian_male_young : wolgade/MakeHuman Team : CC0
+skin/male/caucasian_male_middleage : wolgade/MakeHuman Team : CC0
+skin/male/caucasian_male_old : wolgade/MakeHuman Team : CC0
+
+skin/male/african_male_young : wolgade/MakeHuman Team : CC0
+skin/male/african_male_middleage : Mindfront : CC0
+skin/male/african_male_old : wolgade/MakeHuman Team : CC0
+
+Please include these credits into your project to comply with CC-BY 1.0 / 4.0 (and also honor their hard work)
+
+*Some textures were altered during development

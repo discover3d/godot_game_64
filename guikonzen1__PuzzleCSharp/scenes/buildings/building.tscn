@@ -1,0 +1,11 @@
+[gd_scene load_steps=2 format=3 uid="uid://jbb4fc5rw6fl"]
+
+[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_27e8i"]
+size = Vector2(64, 64)
+
+[node name="Building" type="Node2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+modulate = Color(8.08597e-06, 0.562971, 0.763637, 1)
+texture = SubResource("PlaceholderTexture2D_27e8i")
+centered = false

@@ -1,0 +1,13 @@
+[gd_scene load_steps=5 format=3 uid="uid://dvl0v108vhw77"]
+
+[ext_resource type="Texture2D" uid="uid://sktyqoj2b5vx" path="res://godot_character_creator/assets/textures/skin/female/caucasian_female_young.png" id="1_2r844"]
+[ext_resource type="ArrayMesh" uid="uid://dwwymcqp6g5p" path="res://godot_character_creator/assets/body.mesh" id="2"]
+[ext_resource type="Skin" uid="uid://dc5r1em81mx3i" path="res://godot_character_creator/assets/skins/body.tres" id="3_aex3t"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_db38r"]
+albedo_texture = ExtResource("1_2r844")
+
+[node name="body" type="MeshInstance3D"]
+material_override = SubResource("StandardMaterial3D_db38r")
+mesh = ExtResource("2")
+skin = ExtResource("3_aex3t")

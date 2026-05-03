@@ -1,0 +1,10 @@
+[gd_scene load_steps=4 format=3 uid="uid://jm7vsoyhreup"]
+
+[ext_resource type="ArrayMesh" path="res://godot_character_creator/assets/eyes.mesh" id="1"]
+[ext_resource type="Material" uid="uid://c6mtwohq3djrl" path="res://godot_character_creator/assets/materials/eyes/amber_eyes.tres" id="1_ih3pq"]
+[ext_resource type="Skin" uid="uid://cu3d6qiur2io0" path="res://godot_character_creator/assets/skins/eyes.tres" id="3_wf1tv"]
+
+[node name="eyes" type="MeshInstance3D"]
+material_override = ExtResource("1_ih3pq")
+mesh = ExtResource("1")
+skin = ExtResource("3_wf1tv")

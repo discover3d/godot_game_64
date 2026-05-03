@@ -1,0 +1,31 @@
+[gd_scene load_steps=5 format=3 uid="uid://de8yquba13vyd"]
+
+[ext_resource type="Script" path="res://godot_character_creator/scripts/editor/character_creation_example.gd" id="1_04tk5"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_pumpk"]
+
+[sub_resource type="Sky" id="Sky_1m1vs"]
+sky_material = SubResource("ProceduralSkyMaterial_pumpk")
+
+[sub_resource type="Environment" id="Environment_yicuc"]
+background_mode = 2
+sky = SubResource("Sky_1m1vs")
+ssao_enabled = true
+ssao_radius = 0.16
+ssao_intensity = 6.89
+ssao_detail = 1.0
+ssao_horizon = 0.0
+ssao_sharpness = 0.0
+ssil_enabled = true
+
+[node name="Node" type="Node"]
+script = ExtResource("1_04tk5")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_yicuc")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(0.786551, 0.521458, 0.330786, -0.615797, 0.62228, 0.483282, 0.0461698, -0.583823, 0.810567, 0, 0, 0)
+light_energy = 0.95
+shadow_enabled = true
+shadow_normal_bias = 0.1

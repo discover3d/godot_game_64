@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3 uid="uid://dvrlwofkixqca"]
+
+[ext_resource type="Script" path="res://godot_character_creator/scripts/editor/mesh_generation.gd" id="1_iayvt"]
+
+[node name="generate" type="Node"]
+script = ExtResource("1_iayvt")
+cloth_array = ["male_jeans_01", "male_shirt_01", "dress_mini_03", "eyes"]
